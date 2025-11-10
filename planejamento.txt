@@ -1,0 +1,4 @@
+Próximas etapas do desenvolvimento:
+- Criar tela de login
+- Implementar cadastro de livros
+- Adicionar sistema de busca e troca de livros
